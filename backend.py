@@ -4,7 +4,6 @@ import joblib
 import pandas as pd
 import psutil
 from plyer import notification
-
 from sklearn.ensemble import IsolationForest
 from sklearn.preprocessing import StandardScaler
 
